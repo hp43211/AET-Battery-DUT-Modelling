@@ -18,8 +18,12 @@
     c_rate_discharge = 3; % C_rate
     battery_capacity = 100.8; %Ah
     internal_resistance = 16*10^(-3)*14/24; %ohm
-    initial_soc = 0.1
-    end_soc = 0.1
+    initial_soc = 0.1;
+    end_soc = 0.1;
+    cell_nominal_voltage = 3.6; % V
+    cell_max_voltage = 4.2; % V
+    battery_nominal_voltage = 14*cell_nominal_voltage; % V
+    battery_max_voltage = 14*cell_max_voltage; % V
 
     %Constant current, not currently modelling taper seen in reality
     charge_current = c_rate_charge * battery_capacity;
@@ -45,7 +49,7 @@
 
     %Heat IO
     chiller_heat = 0.5*10^8; %W
-    chiller_KP = 10^5;
+    chiller_KP = 5*10^5;
     chiller_KI = 10^2;
     inlet_reference_temp = 273.15+45; %K
 
