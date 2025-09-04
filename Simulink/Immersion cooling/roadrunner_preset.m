@@ -44,7 +44,7 @@
 
 
     %Flow rates
-    dielectric_flowrate = 1*60/1000; %m^3/s
+    dielectric_flowrate = 1/(60*1000); %m^3/s
     wg_flowrate = 0.5; %kg/s
 
     %Heat IO
